@@ -1,0 +1,65 @@
+name: smp
+version: '${version}'
+main: de.mktv.smp.main
+api-version: '26.2'
+load: POSTWORLD
+
+commands:
+  backpack:
+    description: Opens your personal backpack
+    usage: /backpack
+    aliases:
+      - bp
+  gbp:
+    description: Opens the global backpack
+    usage: /gbp
+    aliases:
+      - globalbackpack
+  spawn:
+    description: Teleports you to spawn
+    usage: /spawn
+  setspawn:
+    description: Sets the server spawn
+    usage: /setspawn
+    permission: smp.setspawn
+  status:
+    description: Sets your chat and tab status
+    usage: /status <text>
+  tban:
+    description: Bans a player until unbanned
+    usage: /tban <player> [duration] [reason]
+    permission: smp.tban
+  tbanlist:
+    description: Shows all banned players
+    usage: /tbanlist
+    permission: smp.tbanlist
+  unban:
+    description: Removes a TBan
+    usage: /unban <player|code>
+    permission: smp.unban
+  tpa:
+    description: Sends a teleport request to a player
+    usage: /tpa <player>
+  tpahere:
+    description: Sends a request for a player to teleport to you
+    usage: /tpahere <player>
+  tpaccept:
+    description: Accepts a teleport request
+    usage: /tpaccept
+  tpdeny:
+    description: Denies a teleport request
+    usage: /tpdeny
+
+permissions:
+  smp.setspawn:
+    description: Allows /setspawn
+    default: op
+  smp.tban:
+    description: Allows /tban
+    default: op
+  smp.tbanlist:
+    description: Allows /tbanlist
+    default: op
+  smp.unban:
+    description: Allows /unban
+    default: op
